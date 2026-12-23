@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-23T09:00:27.851Z",
+  "when": "2026-12-23T09:35:23.985Z",
   "checks": [
     {
       "name": "初始（未解锁）AudioContext 挂起，不违规出声",
@@ -9,7 +9,7 @@
     {
       "name": "首次点击后解锁并播放奔跑 BGM",
       "ok": true,
-      "detail": "ctx=running normal(t=1.61,paused=false) gain.bgm=0.4"
+      "detail": "ctx=running normal(t=1.62,paused=false) gain.bgm=0.4"
     },
     {
       "name": "BGM 总线增益在预算内（≤ 0.5×0.8）",
@@ -49,7 +49,7 @@
     {
       "name": "22 秒自动游玩：音效与语音持续触发（含守关 BOSS 战）",
       "ok": true,
-      "detail": "sfxTriggered=285 dist=1341m coins=389 laughs?true magnet?true"
+      "detail": "sfxTriggered=286 dist=1346m coins=390 laughs?true magnet?true"
     },
     {
       "name": "声部并发未超上限（≤ 22）且无抢占丢失",
@@ -74,12 +74,12 @@
     {
       "name": "结算 → 再来一局：normal 主题重新响起，death 淡出暂停",
       "ok": true,
-      "detail": "normal(t=1.1) death(paused=true) scene=play"
+      "detail": "normal(t=1.11) death(paused=true) scene=play"
     },
     {
       "name": "结算 → 首页：回到 menu 状态，normal 主题续播",
       "ok": true,
-      "detail": "scene=home state=menu normal(t=1.42,paused=false) death(paused=true)"
+      "detail": "scene=home state=menu normal(t=1.41,paused=false) death(paused=true)"
     }
   ],
   "errors": [],
@@ -90,7 +90,7 @@
       "voices": 2,
       "superLaugh": {
         "paused": false,
-        "t": 0.45,
+        "t": 0.52,
         "want": false,
         "routed": false,
         "vol": 0.73
@@ -111,7 +111,7 @@
         "activeVoices": 2,
         "peakVoices": 3,
         "forcedStops": 0,
-        "sfxTriggered": 285,
+        "sfxTriggered": 286,
         "decodedClips": 3,
         "decodedBytes": 351660,
         "streamClips": 5,
@@ -148,7 +148,7 @@
         "streams": {
           "MUS_Theme_Normal": {
             "paused": false,
-            "t": 26.35,
+            "t": 26.28,
             "want": true,
             "routed": true,
             "vol": 1
@@ -162,7 +162,7 @@
           },
           "VO_SuperLaugh": {
             "paused": false,
-            "t": 0.48,
+            "t": 0.54,
             "want": false,
             "routed": false,
             "vol": 0.73
@@ -185,17 +185,17 @@
       },
       "status": {
         "phase": "run",
-        "distM": 1341,
-        "coins": 389,
-        "score": 4767,
+        "distM": 1346,
+        "coins": 390,
+        "score": 4785,
         "chapter": 2,
         "loop": 0,
         "energy": 100,
         "shield": true,
-        "magnet": 0.8,
-        "laugh": 4.21,
-        "reward": 4.17,
-        "boost": 2.15,
+        "magnet": 0.73,
+        "laugh": 4.14,
+        "reward": 4.11,
+        "boost": 2.08,
         "chests": 6,
         "push": 0,
         "blocked": false,
@@ -205,7 +205,7 @@
         "pushed": false,
         "boss": null,
         "bossAtM": 10000,
-        "nextBossM": 8659,
+        "nextBossM": 8654,
         "bosses": 0
       }
     },
@@ -224,7 +224,7 @@
       "streams": {
         "MUS_Theme_Normal": {
           "paused": true,
-          "t": 4.33,
+          "t": 4.34,
           "want": false,
           "routed": true,
           "vol": 1

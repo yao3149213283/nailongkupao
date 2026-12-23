@@ -50,7 +50,7 @@
     'run→run': { fade: 0, how: 'noop' },
     'result→result': { fade: 0, how: 'noop' }
   }
-  const MUSIC_GAIN = { menu: 0.78, run: 0.92, result: 0.82 }
+  const MUSIC_GAIN = { menu: 0.95, run: 1.0, result: 0.9 }
 
   const IS_FILE = typeof location !== 'undefined' && location.protocol === 'file:'
 
@@ -105,12 +105,11 @@
     }
 
     // —— 解锁：浏览器要求首次用户手势后才能出声 ——
+    // 每次手势都重试待播元素：play() 可能因自动播放策略被拒，不能只尝试一次就放弃
     A.unlock = function () {
       if (!A.ctx) initGraph()
-      if (A.ctx && A.ctx.state === 'suspended') A.ctx.resume()
-      if (A.unlocked) return
+      if (A.ctx && A.ctx.state === 'suspended') { try { A.ctx.resume() } catch (e) { /* ignore */ } }
       A.unlocked = true
-      // 流式元素若处于待播状态则启动
       for (const k in A.els) {
         const e = A.els[k]
         if (e._wantPlay && e.paused) safePlay(e)
@@ -129,7 +128,9 @@
     function safePlay(el) {
       try {
         const p = el.play()
-        if (p && p.catch) p.catch(() => { el._blocked = true })
+        if (p && p.then) {
+          p.then(() => { el._blocked = false }).catch(() => { el._blocked = true })
+        }
       } catch (e) { /* ignore */ }
     }
 
@@ -324,10 +325,12 @@
           startEl(eD)
         }
       } else if (to === 'run' || to === 'menu') {
+        // 菜单 / 奔跑统一使用 MUS_Theme_Normal.mp3；进入运行状态时从头播放
         if (eN) {
           cancelPause(eN)
-          try { if (from === 'result' && A.graph) eN.currentTime = 0 } catch (e) { /* ignore */ }
+          try { if (from !== to) eN.currentTime = 0 } catch (e) { /* ignore */ }
           startEl(eN)
+          if (A.unlocked && eN.paused) safePlay(eN)
         }
         if (eD) schedulePause(eD, tr.fade)
       }

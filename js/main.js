@@ -828,6 +828,10 @@
       slide: { x: 44, y: H - 30 - 128, w: 128, h: 128, cx: 44 + 64, cy: H - 30 - 64, r: 64 }
     }
   }
+  // 任何一次手势都再尝试解锁音频（play() 首次可能被浏览器拦截，不能只赌第一次）
+  for (const evName of ['pointerup', 'touchend', 'click']) {
+    window.addEventListener(evName, () => audio.unlock(), { passive: true })
+  }
   canvas.addEventListener('pointerdown', (e) => {
     e.preventDefault()
     audio.unlock()
