@@ -1,6 +1,10 @@
 # 本地工具缓存与工作记录
-.tools/.npmcache/
+.tools/
 .workbuddy/
+
+# 部署产物与 Wrangler 本地缓存（由 npm run build 重新生成）
+dist/
+.wrangler/
 
 # QA 截图与跑图产物（保留 qa 下的 json/txt 报告）
 qa/shots/

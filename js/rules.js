@@ -87,7 +87,7 @@
       deadT: 0,
       cause: null,
       revived: false,
-      // 守关 BOSS（每 1 万米一个）
+      // 守关 BOSS（每 4500 米一个）
       boss: null,
       bossT: 0,
       bossDoneT: 0,
@@ -373,7 +373,7 @@
     state.phase = 'boss'
     state.bossT = 0
     state.boss = { chapter: idx, stage: state.bossStage, name: def.name, img: def.img, need, charge: 0, hits: 0, defeated: false }
-    state.bossAtM += RULES.bossEveryM // 下一个 BOSS 排在下个 1 万米
+    state.bossAtM += RULES.bossEveryM // 下一个 BOSS 排在下个 4500 米
     // 角色停下：清掉滑铲 / 跳跃 / 顶退等状态，站定在跑道中间
     state.sliding = false
     state.slideT = 0
@@ -593,7 +593,7 @@
     }
     state.blocked = false
 
-    // —— 守关 BOSS：每跑满 1 万米停下打 BOSS，打赢才进入下一关（章节主题照常按里程切换）——
+    // —— 守关 BOSS：每跑满 4500 米停下打 BOSS，打赢才进入下一关（章节主题照常按里程切换）——
     if (state.distM >= state.bossAtM) {
       startBoss(state)
       return

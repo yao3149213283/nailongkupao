@@ -1,8 +1,8 @@
-// 守关 BOSS 浏览器实测（每 1 万米一个）：
-//  A) 真实键盘：跑到 1 万米 → BOSS 登场、世界暂停 → 连点空格蓄力 → 打满击败 → 进入下一关（下一个 BOSS 排到 2 万米）
+// 守关 BOSS 浏览器实测（每 4500 米一个）：
+//  A) 真实键盘：跑到 4500 米 → BOSS 登场、世界暂停 → 连点空格蓄力 → 打满击败 → 进入下一关（下一个 BOSS 排到 9000 米）
 //  B) 手机触控：点击画面同样可以蓄力
-//  C) 自动 bot：连续两关（10km / 20km）都能连点通过，蓄力次数 8 → 10
-// 说明：为免测试空跑两分钟，用 __NK.run 直接把主角挪到 1 万米前一点（规则判定与真实游玩完全一致）。
+//  C) 自动 bot：连续两关（4.5km / 9km）都能连点通过，蓄力次数 8 → 10
+// 说明：为免测试空跑，用 __NK.run 直接把主角挪到 4500 米前一点（规则判定与真实游玩完全一致）。
 import { chromium } from 'playwright-core'
 import { mkdirSync, writeFileSync } from 'node:fs'
 const OUT = 'qa/boss'
@@ -38,10 +38,10 @@ async function jumpNearBoss(page, meters) {
   await page.goto(URL + '?scene=play&seed=61')
   await page.waitForFunction(() => window.__NK && window.__NK.S.scene === 'play', null, { timeout: 30000 })
   await sleep(250)
-  await jumpNearBoss(page, 10000)
+  await jumpNearBoss(page, 4500)
   await page.waitForFunction(() => { const r = window.__NK.run; return r && r.phase === 'boss' }, null, { timeout: 6000 })
   const b0 = await st(page)
-  chk('跑满 1 万米，守关 BOSS 在右侧登场并接管流程', b0.phase === 'boss' && b0.boss && b0.boss.name === '发条爆破王' && b0.boss.need === 8 && b0.boss.charge === 0 && b0.distM >= 10000 && b0.distM < 10001, JSON.stringify(b0))
+  chk('跑满 4500 米，守关 BOSS 在右侧登场并接管流程', b0.phase === 'boss' && b0.boss && b0.boss.name === '发条爆破王' && b0.boss.need === 8 && b0.boss.charge === 0 && b0.distM >= 4500 && b0.distM < 4501, JSON.stringify(b0))
   const cam0 = b0.camX, dist0 = b0.distM
   await sleep(320)
   const b1 = await st(page)
@@ -64,7 +64,7 @@ async function jumpNearBoss(page, meters) {
   await page.screenshot({ path: `${OUT}/03-boss-defeat.png` })
   await sleep(1000)
   const b5 = await st(page)
-  chk('击败后进入下一关：下一个 BOSS 排在 2 万米，角色继续奔跑', b5.phase === 'run' && b5.distM > 10001 && b5.bossAtM === 20000 && b5.bossStage === 1, JSON.stringify({ phase: b5.phase, dist: b5.distM, bossAtM: b5.bossAtM, stage: b5.bossStage }))
+  chk('击败后进入下一关：下一个 BOSS 排在 9000 米，角色继续奔跑', b5.phase === 'run' && b5.distM > 4501 && b5.bossAtM === 9000 && b5.bossStage === 1, JSON.stringify({ phase: b5.phase, dist: b5.distM, bossAtM: b5.bossAtM, stage: b5.bossStage }))
   await page.screenshot({ path: `${OUT}/04-next-stage.png` })
   report.samples.keyboard = { b0, b2, b3, b4, b5 }
   await ctx.close()
@@ -78,7 +78,7 @@ async function jumpNearBoss(page, meters) {
   await page.goto(URL + '?scene=play&seed=62')
   await page.waitForFunction(() => window.__NK && window.__NK.S.scene === 'play', null, { timeout: 30000 })
   await sleep(250)
-  await jumpNearBoss(page, 10000)
+  await jumpNearBoss(page, 4500)
   await page.waitForFunction(() => { const r = window.__NK.run; return r && r.phase === 'boss' }, null, { timeout: 6000 })
   const cdp = await ctx.newCDPSession(page)
   const rect = await page.evaluate(() => { const r = document.getElementById('game').getBoundingClientRect(); return { x: r.left + r.width * 0.5, y: r.top + r.height * 0.42 } })
@@ -98,12 +98,12 @@ async function jumpNearBoss(page, meters) {
     await sleep(90)
   }
   const m2 = await st(page)
-  chk('手机横屏：连点打满击败 BOSS 并过关', m2.bosses === 1 && m2.phase === 'run' && m2.bossAtM === 20000, JSON.stringify({ phase: m2.phase, bosses: m2.bosses, bossAtM: m2.bossAtM }))
+  chk('手机横屏：连点打满击败 BOSS 并过关', m2.bosses === 1 && m2.phase === 'run' && m2.bossAtM === 9000, JSON.stringify({ phase: m2.phase, bosses: m2.bosses, bossAtM: m2.bossAtM }))
   report.samples.touch = { m1, m2 }
   await ctx.close()
 }
 
-// ── C) 自动 bot：第 1 关（10km）与第 2 关（20km）都能连点通过 ──
+// ── C) 自动 bot：第 1 关（4.5km）与第 2 关（9km）都能连点通过 ──
 {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 })
   const page = await ctx.newPage()
@@ -111,21 +111,21 @@ async function jumpNearBoss(page, meters) {
   await page.goto(URL + '?scene=play&bot&seed=5')
   await page.waitForFunction(() => window.__NK && window.__NK.S.scene === 'play', null, { timeout: 30000 })
   await sleep(200)
-  await jumpNearBoss(page, 10000)
+  await jumpNearBoss(page, 4500)
   await page.waitForFunction(() => { const r = window.__NK.run; return r.phase === 'boss' && r.boss && r.boss.stage === 0 }, null, { timeout: 6000 })
   const c1 = await st(page)
   await page.screenshot({ path: `${OUT}/06-bot-boss1.png` })
   await page.waitForFunction(() => window.__NK.run.stats.bosses >= 1 && window.__NK.run.phase === 'run', null, { timeout: 12000 })
   const c2 = await st(page)
   await sleep(150)
-  await jumpNearBoss(page, 20000)
+  await jumpNearBoss(page, 9000)
   await page.waitForFunction(() => { const r = window.__NK.run; return r.phase === 'boss' && r.boss && r.boss.stage === 1 }, null, { timeout: 6000 })
   const c3 = await st(page)
   await page.screenshot({ path: `${OUT}/07-bot-boss2.png` })
   await page.waitForFunction(() => window.__NK.run.stats.bosses >= 2 && window.__NK.run.phase === 'run', null, { timeout: 20000 })
   const c4 = await st(page)
-  chk('自动试玩：第 1 关 BOSS（10km，需 8 次）被连点击败', c1.phase === 'boss' && c1.boss.need === 8 && c1.boss.name === '发条爆破王' && c2.bosses === 1, JSON.stringify({ need: c1.boss.need, name: c1.boss.name, afterBosses: c2.bosses }))
-  chk('自动试玩：第 2 关 BOSS（20km，需 10 次）同样被击败，下一个排在 3 万米', c3.phase === 'boss' && c3.boss.need === 10 && c3.boss.stage === 1 && c4.bosses === 2 && c4.bossAtM === 30000, JSON.stringify({ need: c3.boss.need, name: c3.boss.name, afterBosses: c4.bosses, bossAtM: c4.bossAtM }))
+  chk('自动试玩：第 1 关 BOSS（4.5km，需 8 次）被连点击败', c1.phase === 'boss' && c1.boss.need === 8 && c1.boss.name === '发条爆破王' && c2.bosses === 1, JSON.stringify({ need: c1.boss.need, name: c1.boss.name, afterBosses: c2.bosses }))
+  chk('自动试玩：第 2 关 BOSS（9km，需 10 次）同样被击败，下一个排在 13500 米', c3.phase === 'boss' && c3.boss.need === 10 && c3.boss.stage === 1 && c4.bosses === 2 && c4.bossAtM === 13500, JSON.stringify({ need: c3.boss.need, name: c3.boss.name, afterBosses: c4.bosses, bossAtM: c4.bossAtM }))
   report.samples.bot = { c1, c2, c3, c4 }
   await ctx.close()
 }

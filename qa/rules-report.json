@@ -1,5 +1,5 @@
 {
-  "when": "2026-12-23T09:04:17.155Z",
+  "when": "2026-12-23T10:20:54.484Z",
   "passed": 93,
   "failed": 0,
   "total": 93,
@@ -9,21 +9,21 @@
       "jumps": 22,
       "djumps": 2,
       "slides": 9,
-      "smashes": 79,
-      "coins": 1439,
+      "smashes": 76,
+      "coins": 1418,
       "laughs": 9,
       "hits": 0,
       "hitAt": 0,
       "maxY": 323.7916666666671,
       "chests": 27,
-      "rewardCoins": 185,
+      "rewardCoins": 177,
       "stomps": 1,
       "blocks": 0,
-      "boosts": 16,
-      "bosses": 0,
-      "distM": 6772.2,
-      "score": 21164,
-      "maxCombo": 257,
+      "boosts": 15,
+      "bosses": 1,
+      "distM": 6569.6,
+      "score": 20702,
+      "maxCombo": 244,
       "chapter": 3,
       "loop": 1,
       "chapterReached": 3,
@@ -34,17 +34,17 @@
         "jump": 22,
         "djump": 2,
         "slide": 9,
-        "coin": 629,
-        "smash": 79,
-        "power": 15,
+        "coin": 608,
+        "smash": 76,
+        "power": 14,
         "hit": 0,
         "laughStart": 9,
         "laughEnd": 8,
         "shieldBreak": 0,
         "revive": 0,
         "chapter": 10,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     },
     {
@@ -52,21 +52,21 @@
       "jumps": 27,
       "djumps": 0,
       "slides": 9,
-      "smashes": 70,
-      "coins": 1368,
+      "smashes": 66,
+      "coins": 1352,
       "laughs": 9,
       "hits": 0,
       "hitAt": 0,
       "maxY": 178.6458333333335,
       "chests": 25,
-      "rewardCoins": 172,
+      "rewardCoins": 167,
       "stomps": 0,
       "blocks": 0,
-      "boosts": 11,
-      "bosses": 0,
-      "distM": 6354.7,
-      "score": 19832,
-      "maxCombo": 329,
+      "boosts": 10,
+      "bosses": 1,
+      "distM": 6140.1,
+      "score": 19401,
+      "maxCombo": 313,
       "chapter": 2,
       "loop": 1,
       "chapterReached": 2,
@@ -77,8 +77,8 @@
         "jump": 27,
         "djump": 0,
         "slide": 9,
-        "coin": 618,
-        "smash": 70,
+        "coin": 602,
+        "smash": 66,
         "power": 14,
         "hit": 0,
         "laughStart": 9,
@@ -86,72 +86,72 @@
         "shieldBreak": 0,
         "revive": 0,
         "chapter": 9,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     },
     {
       "seed": 3,
-      "jumps": 23,
+      "jumps": 22,
       "djumps": 0,
-      "slides": 10,
-      "smashes": 78,
-      "coins": 1464,
+      "slides": 11,
+      "smashes": 76,
+      "coins": 1424,
       "laughs": 9,
       "hits": 0,
       "hitAt": 0,
       "maxY": 178.6458333333335,
-      "chests": 28,
+      "chests": 27,
       "rewardCoins": 184,
       "stomps": 0,
       "blocks": 0,
-      "boosts": 14,
-      "bosses": 0,
-      "distM": 6615.3,
-      "score": 21005,
-      "maxCombo": 267,
-      "chapter": 3,
+      "boosts": 15,
+      "bosses": 1,
+      "distM": 6494.1,
+      "score": 20627,
+      "maxCombo": 257,
+      "chapter": 2,
       "loop": 1,
-      "chapterReached": 3,
+      "chapterReached": 2,
       "phase": "run",
       "t": 90,
       "cause": null,
       "counts": {
-        "jump": 23,
+        "jump": 22,
         "djump": 0,
-        "slide": 10,
-        "coin": 624,
-        "smash": 78,
+        "slide": 11,
+        "coin": 614,
+        "smash": 76,
         "power": 15,
         "hit": 0,
         "laughStart": 9,
-        "laughEnd": 9,
+        "laughEnd": 8,
         "shieldBreak": 0,
         "revive": 0,
-        "chapter": 10,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "chapter": 9,
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     },
     {
       "seed": 4,
-      "jumps": 28,
+      "jumps": 27,
       "djumps": 1,
       "slides": 11,
-      "smashes": 67,
-      "coins": 1432,
-      "laughs": 9,
+      "smashes": 65,
+      "coins": 1420,
+      "laughs": 8,
       "hits": 0,
       "hitAt": 0,
       "maxY": 323.46527777777817,
       "chests": 26,
-      "rewardCoins": 217,
+      "rewardCoins": 214,
       "stomps": 0,
       "blocks": 0,
       "boosts": 12,
-      "bosses": 0,
-      "distM": 6449.5,
-      "score": 20139,
+      "bosses": 1,
+      "distM": 6307.7,
+      "score": 19936,
       "maxCombo": 348,
       "chapter": 2,
       "loop": 1,
@@ -160,20 +160,20 @@
       "t": 90,
       "cause": null,
       "counts": {
-        "jump": 28,
+        "jump": 27,
         "djump": 1,
         "slide": 11,
-        "coin": 652,
-        "smash": 67,
+        "coin": 640,
+        "smash": 65,
         "power": 14,
         "hit": 0,
-        "laughStart": 9,
+        "laughStart": 8,
         "laughEnd": 8,
         "shieldBreak": 0,
         "revive": 0,
         "chapter": 9,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     },
     {
@@ -181,24 +181,24 @@
       "jumps": 22,
       "djumps": 1,
       "slides": 15,
-      "smashes": 72,
-      "coins": 1419,
-      "laughs": 9,
+      "smashes": 70,
+      "coins": 1381,
+      "laughs": 8,
       "hits": 0,
       "hitAt": 0,
       "maxY": 323.84027777777817,
-      "chests": 26,
-      "rewardCoins": 194,
+      "chests": 25,
+      "rewardCoins": 192,
       "stomps": 0,
       "blocks": 0,
       "boosts": 14,
-      "bosses": 0,
-      "distM": 6608.4,
-      "score": 20448,
-      "maxCombo": 428,
-      "chapter": 3,
+      "bosses": 1,
+      "distM": 6434.2,
+      "score": 20046,
+      "maxCombo": 420,
+      "chapter": 2,
       "loop": 1,
-      "chapterReached": 3,
+      "chapterReached": 2,
       "phase": "run",
       "t": 90,
       "cause": null,
@@ -206,38 +206,38 @@
         "jump": 22,
         "djump": 1,
         "slide": 15,
-        "coin": 639,
-        "smash": 72,
-        "power": 15,
+        "coin": 631,
+        "smash": 70,
+        "power": 14,
         "hit": 0,
-        "laughStart": 9,
+        "laughStart": 8,
         "laughEnd": 8,
         "shieldBreak": 0,
         "revive": 0,
-        "chapter": 10,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "chapter": 9,
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     },
     {
       "seed": 6,
-      "jumps": 24,
+      "jumps": 23,
       "djumps": 4,
       "slides": 14,
-      "smashes": 66,
-      "coins": 1306,
+      "smashes": 67,
+      "coins": 1266,
       "laughs": 8,
       "hits": 0,
       "hitAt": 0,
       "maxY": 323.84027777777817,
-      "chests": 24,
-      "rewardCoins": 172,
+      "chests": 23,
+      "rewardCoins": 165,
       "stomps": 0,
       "blocks": 0,
       "boosts": 12,
-      "bosses": 0,
-      "distM": 6328.9,
-      "score": 18995,
+      "bosses": 1,
+      "distM": 6258.7,
+      "score": 18936,
       "maxCombo": 339,
       "chapter": 2,
       "loop": 1,
@@ -246,20 +246,20 @@
       "t": 90,
       "cause": null,
       "counts": {
-        "jump": 24,
+        "jump": 23,
         "djump": 4,
         "slide": 14,
-        "coin": 586,
-        "smash": 66,
-        "power": 14,
+        "coin": 576,
+        "smash": 67,
+        "power": 12,
         "hit": 0,
         "laughStart": 8,
         "laughEnd": 7,
         "shieldBreak": 0,
         "revive": 0,
         "chapter": 9,
-        "bossStart": 0,
-        "bossDefeat": 0
+        "bossStart": 1,
+        "bossDefeat": 1
       }
     }
   ],
@@ -417,32 +417,32 @@
     {
       "name": "种子 1：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6772m ch=4 score=21164 coins=1439 jumps=22 dj=2 slides=9 laughs=9 smash=79 combo=257"
+      "detail": "t=90.0s dist=6570m ch=4 score=20702 coins=1418 jumps=22 dj=2 slides=9 laughs=9 smash=76 combo=244"
     },
     {
       "name": "种子 2：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6355m ch=3 score=19832 coins=1368 jumps=27 dj=0 slides=9 laughs=9 smash=70 combo=329"
+      "detail": "t=90.0s dist=6140m ch=3 score=19401 coins=1352 jumps=27 dj=0 slides=9 laughs=9 smash=66 combo=313"
     },
     {
       "name": "种子 3：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6615m ch=4 score=21005 coins=1464 jumps=23 dj=0 slides=10 laughs=9 smash=78 combo=267"
+      "detail": "t=90.0s dist=6494m ch=3 score=20627 coins=1424 jumps=22 dj=0 slides=11 laughs=9 smash=76 combo=257"
     },
     {
       "name": "种子 4：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6450m ch=3 score=20139 coins=1432 jumps=28 dj=1 slides=11 laughs=9 smash=67 combo=348"
+      "detail": "t=90.0s dist=6308m ch=3 score=19936 coins=1420 jumps=27 dj=1 slides=11 laughs=8 smash=65 combo=348"
     },
     {
       "name": "种子 5：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6608m ch=4 score=20448 coins=1419 jumps=22 dj=1 slides=15 laughs=9 smash=72 combo=428"
+      "detail": "t=90.0s dist=6434m ch=3 score=20046 coins=1381 jumps=22 dj=1 slides=15 laughs=8 smash=70 combo=420"
     },
     {
       "name": "种子 6：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
       "pass": true,
-      "detail": "t=90.0s dist=6329m ch=3 score=18995 coins=1306 jumps=24 dj=4 slides=14 laughs=8 smash=66 combo=339"
+      "detail": "t=90.0s dist=6259m ch=3 score=18936 coins=1266 jumps=23 dj=4 slides=14 laughs=8 smash=67 combo=339"
     },
     {
       "name": "30 秒内出现首次大笑（爽点）",
@@ -562,17 +562,17 @@
     {
       "name": "贪心 bot 240s 内跑完一圈进入第 2 轮",
       "pass": true,
-      "detail": "dist=22835m loop=5 ch=6 score=63198 coins=3721 laughs=22 smash=204 chests=75 maxCombo=366 phase=run"
+      "detail": "dist=22473m loop=5 ch=6 score=63749 coins=3769 laughs=23 smash=212 chests=76 maxCombo=246 phase=run"
     },
     {
       "name": "基础速度封顶（含加速带/大笑倍率后不超过上限×倍率）",
       "pass": true,
-      "detail": "speed=1050.0 base=1050 cap=1050 上限(含倍率)=1688"
+      "detail": "speed=1688.4 base=1050 cap=1050 上限(含倍率)=1688"
     },
     {
-      "name": "240 秒长局跑过 1 万米并连点击败守关 BOSS",
+      "name": "240 秒长局跑过多个 BOSS 里程并连点击败每个守关 BOSS",
       "pass": true,
-      "detail": "dist=22835m bossStart=2 bossDefeat=2 bosses=2"
+      "detail": "dist=22473m bossStart=4 bossDefeat=4 bosses=4 里程应过=4"
     },
     {
       "name": "第 2 轮速度高于第 1 轮",
@@ -685,12 +685,12 @@
       "detail": "boosts=4 phase=run dist=2177m"
     },
     {
-      "name": "1 万米之前不会冒出 BOSS；跑满 1 万米时守关 BOSS 登场接管画面",
+      "name": "4500 米之前不会冒出 BOSS；跑满 4500 米时守关 BOSS 登场接管画面",
       "pass": true,
-      "detail": "{\"idx\":0,\"stage\":0,\"name\":\"发条爆破王\",\"need\":8,\"distM\":10000,\"phase\":\"boss\",\"boss\":\"发条爆破王\"} 登场前=9999.3"
+      "detail": "{\"idx\":0,\"stage\":0,\"name\":\"发条爆破王\",\"need\":8,\"distM\":4500.1,\"phase\":\"boss\",\"boss\":\"发条爆破王\"} 登场前=4499.5"
     },
     {
-      "name": "BOSS 登场时角色站定、前方清出安全跑道，下一个 BOSS 排到 2 万米",
+      "name": "BOSS 登场时角色站定、前方清出安全跑道，下一个 BOSS 排到 9000 米",
       "pass": true,
       "detail": "站定=true 前方无障碍=true"
     },
@@ -707,17 +707,17 @@
     {
       "name": "蓄力打满即击败 BOSS：回到跑道、+分数、记录击败数",
       "pass": true,
-      "detail": "{\"gain\":200,\"stage\":0,\"name\":\"发条爆破王\",\"phase\":\"run\",\"bosses\":1,\"bossGone\":true,\"nextM\":10000,\"bossAtM\":20000,\"bossStage\":1}"
+      "detail": "{\"gain\":200,\"stage\":0,\"name\":\"发条爆破王\",\"phase\":\"run\",\"bosses\":1,\"bossGone\":true,\"nextM\":4500,\"bossAtM\":9000,\"bossStage\":1}"
     },
     {
-      "name": "击败后进入下一关：距下一个 BOSS 约 1 万米",
+      "name": "击败后进入下一关：距下一个 BOSS 约 4500 米",
       "pass": true,
-      "detail": "nextM=10000 bossAtM=20000"
+      "detail": "nextM=4500 bossAtM=9000"
     },
     {
-      "name": "每 1 万米一个 BOSS：10km、20km … 80km 依次登场",
+      "name": "每 4500 米一个 BOSS：4.5km、9km … 36km 依次登场",
       "pass": true,
-      "detail": "10000,20000,30000,40000,50000,60000,70000,80000"
+      "detail": "4500,9000,13500,18000,22500,27000,31500,36000"
     },
     {
       "name": "蓄力次数逐关 +2（8/10/12/…/22），BOSS 立绘按 7 个循环（第 8 关回到第 1 个）",
@@ -725,9 +725,9 @@
       "detail": "8:发条爆破王 / 10:黑化企鹅首领 / 12:刀盾狗将军 / 14:紫帽大法师 / 16:重锤督军 / 18:盾卫统领 / 20:偷笑魔王 / 22:发条爆破王"
     },
     {
-      "name": "连续 8 关击败后 bossStage=8、击败数=8，下一个 BOSS 排在 90km",
+      "name": "连续 8 关击败后 bossStage=8、击败数=8，下一个 BOSS 排在 40.5km",
       "pass": true,
-      "detail": "stage=8 bosses=8 bossAtM=90000"
+      "detail": "stage=8 bosses=8 bossAtM=40500"
     }
   ]
 }

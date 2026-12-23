@@ -87,8 +87,8 @@
     boostSmashScore: 12,
     padFirstM: 120, // 第一条加速带位置（米，带随机浮动）
     padEveryM: 235, // 之后每 ~235 米一条
-    // —— 守关 BOSS（至少每 1 万米出现一次）——
-    bossEveryM: 10000, // 每隔多少米出现一个守关 BOSS（第一个在 10000 米，之后 20000、30000…）
+    // —— 守关 BOSS（每 4500 米出现一次）——
+    bossEveryM: 4500, // 每隔多少米出现一个守关 BOSS（第一个在 4500 米，之后 9000、13500…）
     bossBase: 8, // 蓄力所需点击次数 = bossBase + 已击败 BOSS 数 × bossNeedPerStage
     bossNeedPerStage: 2,
     bossScore: 200, // 击败奖励基础分（+ 第几关 × bossScorePerChapter）

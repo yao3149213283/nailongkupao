@@ -1,0 +1,15 @@
+{
+  "name": "nailong-kupao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "奶龙酷跑：纯静态 HTML5 Canvas 横屏跑酷小游戏（离线可玩，可部署 Cloudflare Pages / GitHub Pages）",
+  "scripts": {
+    "build": "node tools/build-dist.mjs",
+    "build:dist": "node tools/build-dist.mjs",
+    "serve": "node tools/serve.mjs 8799 .",
+    "serve:dist": "node tools/serve.mjs 8800 dist",
+    "test": "node tests/rules.test.mjs",
+    "test:qa": "node tools/qa-flow.mjs && node tools/qa-boss.mjs && node tools/qa-meta.mjs && node tools/qa-block.mjs && node tools/audio-test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

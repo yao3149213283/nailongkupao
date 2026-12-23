@@ -1,0 +1,24 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# 入口页面：每次都校验，保证发版后立刻生效
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 脚本没有文件名哈希：给 1 小时缓存，更新后最迟 1 小时生效
+/js/*
+  Cache-Control: public, max-age=3600
+
+# 图片与音频（文件名固定）：缓存 7 天，换素材时保留文件名即可生效（最长等 7 天或强刷）
+/assets/img/*
+  Cache-Control: public, max-age=604800
+
+/assets/audio/*
+  Cache-Control: public, max-age=604800
+
+/assets/*.json
+  Cache-Control: public, max-age=3600

@@ -1,0 +1,7 @@
+# Cloudflare Pages 项目配置（Wrangler 读取）
+# 先执行 npm run build 生成 dist/，再在项目目录运行：
+#   npx wrangler pages deploy            （首次会要求登录并选择/创建项目）
+# 或在 Cloudflare 控制台用 Git 集成：构建命令 npm run build，输出目录 dist
+name = "nailong-kupao"
+compatibility_date = "2026-12-23"
+pages_build_output_dir = "./dist"

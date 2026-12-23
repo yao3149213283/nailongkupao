@@ -1,15 +1,15 @@
 {
-  "when": "2026-12-23T08:58:55.061Z",
+  "when": "2026-12-23T10:04:49.739Z",
   "checks": [
     {
-      "name": "跑满 1 万米，守关 BOSS 在右侧登场并接管流程",
+      "name": "跑满 4500 米，守关 BOSS 在右侧登场并接管流程",
       "ok": true,
-      "detail": "{\"phase\":\"boss\",\"chapter\":0,\"distM\":10000.5,\"camX\":120006.5,\"boss\":{\"name\":\"发条爆破王\",\"stage\":0,\"charge\":0,\"need\":8,\"defeated\":false},\"bosses\":0,\"bossAtM\":20000,\"bossStage\":0,\"scene\":\"play\",\"lives\":true}"
+      "detail": "{\"phase\":\"boss\",\"chapter\":6,\"distM\":4500.3,\"camX\":54003.72,\"boss\":{\"name\":\"发条爆破王\",\"stage\":0,\"charge\":0,\"need\":8,\"defeated\":false},\"bosses\":0,\"bossAtM\":9000,\"bossStage\":0,\"scene\":\"play\",\"lives\":true}"
     },
     {
       "name": "BOSS 战期间角色与世界暂停（里程、相机不再推进）",
       "ok": true,
-      "detail": "cam 120006.5→120006.5 dist 10000.5→10000.5"
+      "detail": "cam 54003.72→54003.72 dist 4500.3→4500.3"
     },
     {
       "name": "连点空格：每次 +1 蓄力（3 次 → 3/8），尚未击败",
@@ -24,12 +24,12 @@
     {
       "name": "蓄力打满（第 8 次）击败 BOSS：回到跑道并获得奖励分",
       "ok": true,
-      "detail": "charge=8 defeated=true score 15→216"
+      "detail": "charge=8 defeated=true score 9→210"
     },
     {
-      "name": "击败后进入下一关：下一个 BOSS 排在 2 万米，角色继续奔跑",
+      "name": "击败后进入下一关：下一个 BOSS 排在 9000 米，角色继续奔跑",
       "ok": true,
-      "detail": "{\"phase\":\"run\",\"dist\":10131.1,\"bossAtM\":20000,\"stage\":1}"
+      "detail": "{\"phase\":\"run\",\"dist\":4613.4,\"bossAtM\":9000,\"stage\":1}"
     },
     {
       "name": "手机横屏：点击画面同样累积蓄力（5 次 → 5/8）",
@@ -39,17 +39,17 @@
     {
       "name": "手机横屏：连点打满击败 BOSS 并过关",
       "ok": true,
-      "detail": "{\"phase\":\"run\",\"bosses\":1,\"bossAtM\":20000}"
+      "detail": "{\"phase\":\"run\",\"bosses\":1,\"bossAtM\":9000}"
     },
     {
-      "name": "自动试玩：第 1 关 BOSS（10km，需 8 次）被连点击败",
+      "name": "自动试玩：第 1 关 BOSS（4.5km，需 8 次）被连点击败",
       "ok": true,
       "detail": "{\"need\":8,\"name\":\"发条爆破王\",\"afterBosses\":1}"
     },
     {
-      "name": "自动试玩：第 2 关 BOSS（20km，需 10 次）同样被击败，下一个排在 3 万米",
+      "name": "自动试玩：第 2 关 BOSS（9km，需 10 次）同样被击败，下一个排在 13500 米",
       "ok": true,
-      "detail": "{\"need\":10,\"name\":\"黑化企鹅首领\",\"afterBosses\":2,\"bossAtM\":30000}"
+      "detail": "{\"need\":10,\"name\":\"黑化企鹅首领\",\"afterBosses\":2,\"bossAtM\":13500}"
     }
   ],
   "errors": [],
@@ -59,9 +59,9 @@
     "keyboard": {
       "b0": {
         "phase": "boss",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -70,16 +70,16 @@
           "defeated": false
         },
         "bosses": 0,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 0,
         "scene": "play",
         "lives": true
       },
       "b2": {
         "phase": "boss",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -88,16 +88,16 @@
           "defeated": false
         },
         "bosses": 0,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 0,
         "scene": "play",
         "lives": true
       },
       "b3": {
         "phase": "boss",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -106,16 +106,16 @@
           "defeated": false
         },
         "bosses": 0,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 0,
         "scene": "play",
         "lives": true
       },
       "b4": {
         "phase": "run",
-        "chapter": 0,
-        "distM": 10002,
-        "camX": 120024,
+        "chapter": 6,
+        "distM": 4501.5,
+        "camX": 54017.93,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -124,16 +124,16 @@
           "defeated": true
         },
         "bosses": 1,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 1,
         "scene": "play",
         "lives": true
       },
       "b5": {
         "phase": "run",
-        "chapter": 1,
-        "distM": 10131.1,
-        "camX": 121572.75,
+        "chapter": 6,
+        "distM": 4613.4,
+        "camX": 55361.11,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -142,7 +142,7 @@
           "defeated": true
         },
         "bosses": 1,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 1,
         "scene": "play",
         "lives": true
@@ -151,9 +151,9 @@
     "touch": {
       "m1": {
         "phase": "boss",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -162,16 +162,16 @@
           "defeated": false
         },
         "bosses": 0,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 0,
         "scene": "play",
         "lives": true
       },
       "m2": {
         "phase": "run",
-        "chapter": 0,
-        "distM": 10007.1,
-        "camX": 120085.25,
+        "chapter": 6,
+        "distM": 4506.8,
+        "camX": 54081.89,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -180,7 +180,7 @@
           "defeated": true
         },
         "bosses": 1,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 1,
         "scene": "play",
         "lives": true
@@ -189,9 +189,9 @@
     "bot": {
       "c1": {
         "phase": "boss",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -200,16 +200,16 @@
           "defeated": false
         },
         "bosses": 0,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 0,
         "scene": "play",
         "lives": true
       },
       "c2": {
         "phase": "run",
-        "chapter": 0,
-        "distM": 10000.5,
-        "camX": 120006.5,
+        "chapter": 6,
+        "distM": 4500.3,
+        "camX": 54003.72,
         "boss": {
           "name": "发条爆破王",
           "stage": 0,
@@ -218,16 +218,16 @@
           "defeated": true
         },
         "bosses": 1,
-        "bossAtM": 20000,
+        "bossAtM": 9000,
         "bossStage": 1,
         "scene": "play",
         "lives": true
       },
       "c3": {
         "phase": "boss",
-        "chapter": 1,
-        "distM": 20000.5,
-        "camX": 240006.5,
+        "chapter": 6,
+        "distM": 9000.5,
+        "camX": 108006.5,
         "boss": {
           "name": "黑化企鹅首领",
           "stage": 1,
@@ -236,16 +236,16 @@
           "defeated": false
         },
         "bosses": 1,
-        "bossAtM": 30000,
+        "bossAtM": 13500,
         "bossStage": 1,
         "scene": "play",
         "lives": true
       },
       "c4": {
         "phase": "run",
-        "chapter": 1,
-        "distM": 20000.5,
-        "camX": 240006.5,
+        "chapter": 6,
+        "distM": 9000.5,
+        "camX": 108006.5,
         "boss": {
           "name": "黑化企鹅首领",
           "stage": 1,
@@ -254,7 +254,7 @@
           "defeated": true
         },
         "bosses": 2,
-        "bossAtM": 30000,
+        "bossAtM": 13500,
         "bossStage": 2,
         "scene": "play",
         "lives": true

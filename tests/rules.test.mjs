@@ -457,7 +457,8 @@ console.log('== 8. 长局：章节推进 / 循环 / 速度上限 ==')
   const s = r.s
   check('贪心 bot 240s 内跑完一圈进入第 2 轮', s.loop >= 1 && s.distM > C.LOOP_LEN, `dist=${s.distM.toFixed(0)}m loop=${s.loop + 1} ch=${s.chapter + 1} score=${Math.floor(s.scoreF)} coins=${s.coins} laughs=${r.counts.laughStart} smash=${r.counts.smash} chests=${s.stats.chests} maxCombo=${s.maxCombo} phase=${s.phase}${s.cause ? ' 死于' + s.cause.name + '@' + s.distM.toFixed(0) + 'm' : ''}`)
   check('基础速度封顶（含加速带/大笑倍率后不超过上限×倍率）', s.speed <= C.RULES.speedCap * C.RULES.boostMul * C.RULES.laughSpeedMul + 1e-6, `speed=${s.speed.toFixed(1)} base=${C.speedAt(s.distM).toFixed(0)} cap=${C.RULES.speedCap} 上限(含倍率)=${(C.RULES.speedCap * C.RULES.boostMul * C.RULES.laughSpeedMul).toFixed(0)}`)
-  check('240 秒长局跑过 1 万米并连点击败守关 BOSS', s.distM >= 10000 && r.counts.bossStart >= 1 && r.counts.bossStart === r.counts.bossDefeat && s.stats.bosses === r.counts.bossDefeat, `dist=${s.distM.toFixed(0)}m bossStart=${r.counts.bossStart} bossDefeat=${r.counts.bossDefeat} bosses=${s.stats.bosses}`)
+  const bossMarks = Math.floor(s.distM / C.RULES.bossEveryM)
+  check('240 秒长局跑过多个 BOSS 里程并连点击败每个守关 BOSS', s.distM >= C.RULES.bossEveryM && r.counts.bossStart >= 1 && r.counts.bossStart === r.counts.bossDefeat && s.stats.bosses === r.counts.bossDefeat && s.stats.bosses >= bossMarks - 1, `dist=${s.distM.toFixed(0)}m bossStart=${r.counts.bossStart} bossDefeat=${r.counts.bossDefeat} bosses=${s.stats.bosses} 里程应过=${bossMarks}`)
   check('第 2 轮速度高于第 1 轮', C.speedAt(100 + C.LOOP_LEN) > C.speedAt(100) + 30, `loop0=${C.speedAt(100).toFixed(0)} loop1=${C.speedAt(100 + C.LOOP_LEN).toFixed(0)}`)
   check('全部 7 章都有背景与图案池', C.CHAPTERS.length === 7 && C.CHAPTERS.every((c) => c.bg && Object.keys(c.pool).length > 0 && c.len > 0))
   check('每个章节池里的图案都存在', C.CHAPTERS.every((c) => Object.keys(c.pool).every((id) => !!C.PATTERN[id])))
@@ -605,10 +606,10 @@ console.log('== 9. 新机制：按住滑铲 / 正面碰撞 / 加速带冲刺 =='
   check('bot 在这 40 秒里踩过加速带并存活', (s.phase === 'run' || s.phase === 'boss') && s.stats.boosts >= 2, `boosts=${s.stats.boosts} phase=${s.phase} dist=${s.distM.toFixed(0)}m`)
 }
 
-console.log('== 10. 守关 BOSS：至少每 1 万米登场 · 世界暂停 · 连点蓄力 · 击败进入下一关 ==')
+console.log('== 10. 守关 BOSS：每 4500 米登场 · 世界暂停 · 连点蓄力 · 击败进入下一关 ==')
 {
   const s = R.createRun(201)
-  // 直接推到第 1 个 1 万米前一点，省去两分钟空跑
+  // 直接推到第 1 个 4500 米前一点，省去长时间空跑
   s.camX = C.RULES.bossEveryM * C.WORLD.PX_PER_M - 70
   s.x = s.camX; s.distM = s.camX / C.WORLD.PX_PER_M
   s.obstacles = []; s.pickups = []; s.nextX = 1e12
@@ -636,15 +637,15 @@ console.log('== 10. 守关 BOSS：至少每 1 万米登场 · 世界暂停 · �
     s.events.length = 0
     if (defeat) break
   }
-  check('1 万米之前不会冒出 BOSS；跑满 1 万米时守关 BOSS 登场接管画面', ranBefore != null && ranBefore < 10000 && !!b0 && b0.phase === 'boss' && b0.distM >= 10000 && b0.distM < 10005 && b0.name === '发条爆破王' && b0.stage === 0, JSON.stringify(b0) + ' 登场前=' + (ranBefore && ranBefore.toFixed(1)))
-  check('BOSS 登场时角色站定、前方清出安全跑道，下一个 BOSS 排到 2 万米', screenOk === true && clearOk === true, '站定=' + screenOk + ' 前方无障碍=' + clearOk)
+  check('4500 米之前不会冒出 BOSS；跑满 4500 米时守关 BOSS 登场接管画面', ranBefore != null && ranBefore < C.RULES.bossEveryM && !!b0 && b0.phase === 'boss' && b0.distM >= C.RULES.bossEveryM && b0.distM < C.RULES.bossEveryM + 5 && b0.name === '发条爆破王' && b0.stage === 0, JSON.stringify(b0) + ' 登场前=' + (ranBefore && ranBefore.toFixed(1)))
+  check('BOSS 登场时角色站定、前方清出安全跑道，下一个 BOSS 排到 9000 米', screenOk === true && clearOk === true, '站定=' + screenOk + ' 前方无障碍=' + clearOk)
   check('BOSS 战期间世界暂停（里程不再推进）', freezeOk === true && !!defeat, 'freezeOk=' + freezeOk)
   check('连点蓄力：每次点击 +1，累计 need 次（第 8 次打满）', b0 && hitCount === b0.need - 1 && hitSeq[0] === 1 && hitSeq[hitSeq.length - 1] === b0.need - 1, 'need=' + (b0 && b0.need) + ' bossHit=' + hitCount + ' 序列=' + hitSeq.join(','))
   check('蓄力打满即击败 BOSS：回到跑道、+分数、记录击败数', !!defeat && defeat.phase === 'run' && defeat.bossGone === true && defeat.gain === C.RULES.bossScore && defeat.bosses === 1 && defeat.bossStage === 1, JSON.stringify(defeat))
-  check('击败后进入下一关：距下一个 BOSS 约 1 万米', defeat && defeat.bossAtM === C.RULES.bossEveryM * 2 && defeat.nextM > 9900 && defeat.nextM <= 10000, 'nextM=' + (defeat && defeat.nextM) + ' bossAtM=' + (defeat && defeat.bossAtM))
+  check('击败后进入下一关：距下一个 BOSS 约 4500 米', defeat && defeat.bossAtM === C.RULES.bossEveryM * 2 && defeat.nextM > C.RULES.bossEveryM - 100 && defeat.nextM <= C.RULES.bossEveryM, 'nextM=' + (defeat && defeat.nextM) + ' bossAtM=' + (defeat && defeat.bossAtM))
 }
 {
-  // 连续 8 关：每 1 万米一个 BOSS，蓄力次数逐关 +2，立绘 7 个循环
+  // 连续 8 关：每 4500 米一个 BOSS，蓄力次数逐关 +2，立绘 7 个循环
   const s = R.createRun(202)
   const list = []
   for (let stage = 0; stage < 8; stage++) {
@@ -661,9 +662,9 @@ console.log('== 10. 守关 BOSS：至少每 1 万米登场 · 世界暂停 · �
     list.push(b0)
     for (let i = 0; i < 4000 && s.phase === 'boss'; i++) { R.step(s, DT, { press: i % 6 === 0 }); s.events.length = 0 }
   }
-  check('每 1 万米一个 BOSS：10km、20km … 80km 依次登场', list.length === 8 && list.every((x, i) => x && x.distM >= 10000 * (i + 1) && x.distM < 10000 * (i + 1) + 2), list.map((x) => x && x.distM).join(','))
+  check('每 4500 米一个 BOSS：4.5km、9km … 36km 依次登场', list.length === 8 && list.every((x, i) => x && x.distM >= C.RULES.bossEveryM * (i + 1) && x.distM < C.RULES.bossEveryM * (i + 1) + 2), list.map((x) => x && x.distM).join(','))
   check('蓄力次数逐关 +2（8/10/12/…/22），BOSS 立绘按 7 个循环（第 8 关回到第 1 个）', list.every((x, i) => x && x.need === 8 + i * 2 && x.stage === i) && list[7].name === list[0].name && list[7].idx === 0, list.map((x) => x && (x.need + ':' + x.name)).join(' / '))
-  check('连续 8 关击败后 bossStage=8、击败数=8，下一个 BOSS 排在 90km', s.bossStage === 8 && s.stats.bosses === 8 && s.phase === 'run' && s.bossAtM === C.RULES.bossEveryM * 9, 'stage=' + s.bossStage + ' bosses=' + s.stats.bosses + ' bossAtM=' + s.bossAtM)
+  check('连续 8 关击败后 bossStage=8、击败数=8，下一个 BOSS 排在 40.5km', s.bossStage === 8 && s.stats.bosses === 8 && s.phase === 'run' && s.bossAtM === C.RULES.bossEveryM * 9, 'stage=' + s.bossStage + ' bosses=' + s.stats.bosses + ' bossAtM=' + s.bossAtM)
 }
 
 const summary = { when: new Date().toISOString(), passed: results.filter((r) => r.pass).length, failed, total: results.length, botRuns, results }
