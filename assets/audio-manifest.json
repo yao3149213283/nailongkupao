@@ -1,0 +1,54 @@
+{
+  "source": "离线原文件（勇者奶蛙传 离线版）assets/audio",
+  "ingested": "2026-12-23T07:15:55.456Z",
+  "clips": [
+    {
+      "file": "audio/MUS_Theme_Normal.mp3",
+      "source": "离线原文件/assets/audio/normal-theme.mp3",
+      "bytes": 870438,
+      "sha256": "0724ff890f6a38ca08ec7ad6c463008f3820219ad277cfae60f845ecb8db3a40"
+    },
+    {
+      "file": "audio/MUS_Theme_Death.mp3",
+      "source": "离线原文件/assets/audio/death-theme.mp3",
+      "bytes": 3372852,
+      "sha256": "b3e96a6b118c5b1b4ac3d672764304a7bdebeaf8bcce31601ea52bdbf59686c9"
+    },
+    {
+      "file": "audio/VO_SuperLaugh.mp3",
+      "source": "离线原文件/assets/audio/super-laugh.mp3",
+      "bytes": 123115,
+      "sha256": "d2bd7a3bd2f3a99305633e6ac7fb11752a457c42110aa5470b603b4909ea25f9"
+    },
+    {
+      "file": "audio/VO_NaidanCheer.mp3",
+      "source": "离线原文件/assets/audio/naidan-sequence-v241.mp3",
+      "bytes": 84661,
+      "sha256": "178303d48e870f3b75c8bbf4fd493b018b2966772df6f327c0902aee73901d6a"
+    },
+    {
+      "file": "audio/VO_PenguinRage.mp3",
+      "source": "离线原文件/assets/audio/penguin-rage.mp3",
+      "bytes": 57568,
+      "sha256": "c8c9af878f98f4c86a9428c6073474737d940a00066af1e6b10262dc7983cbfe"
+    },
+    {
+      "file": "audio/SFX_ShortLaugh.mp3",
+      "source": "离线原文件/assets/audio/laugh.mp3",
+      "bytes": 13766,
+      "sha256": "364ce7dd3e19c196d5337c599fda98f6068d36cc2bd0a875e764675f21a51336"
+    },
+    {
+      "file": "audio/SFX_DogCall.mp3",
+      "source": "离线原文件/assets/audio/dog-call.mp3",
+      "bytes": 19042,
+      "sha256": "c442fdf7a2e4c8bb738d7a0fe5815d4114a351b67edcc8024b245a2b3fb1793d"
+    },
+    {
+      "file": "audio/SFX_PenguinDeath.mp3",
+      "source": "离线原文件/assets/audio/penguin-death.mp3",
+      "bytes": 6098,
+      "sha256": "7154e3d5d1fe2b29d6dd3fe65c89917c0f904d483721de1d526df13fa4e88bb3"
+    }
+  ]
+}

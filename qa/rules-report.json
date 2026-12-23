@@ -1,0 +1,733 @@
+{
+  "when": "2026-12-23T09:04:17.155Z",
+  "passed": 93,
+  "failed": 0,
+  "total": 93,
+  "botRuns": [
+    {
+      "seed": 1,
+      "jumps": 22,
+      "djumps": 2,
+      "slides": 9,
+      "smashes": 79,
+      "coins": 1439,
+      "laughs": 9,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 323.7916666666671,
+      "chests": 27,
+      "rewardCoins": 185,
+      "stomps": 1,
+      "blocks": 0,
+      "boosts": 16,
+      "bosses": 0,
+      "distM": 6772.2,
+      "score": 21164,
+      "maxCombo": 257,
+      "chapter": 3,
+      "loop": 1,
+      "chapterReached": 3,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 22,
+        "djump": 2,
+        "slide": 9,
+        "coin": 629,
+        "smash": 79,
+        "power": 15,
+        "hit": 0,
+        "laughStart": 9,
+        "laughEnd": 8,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 10,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    },
+    {
+      "seed": 2,
+      "jumps": 27,
+      "djumps": 0,
+      "slides": 9,
+      "smashes": 70,
+      "coins": 1368,
+      "laughs": 9,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 178.6458333333335,
+      "chests": 25,
+      "rewardCoins": 172,
+      "stomps": 0,
+      "blocks": 0,
+      "boosts": 11,
+      "bosses": 0,
+      "distM": 6354.7,
+      "score": 19832,
+      "maxCombo": 329,
+      "chapter": 2,
+      "loop": 1,
+      "chapterReached": 2,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 27,
+        "djump": 0,
+        "slide": 9,
+        "coin": 618,
+        "smash": 70,
+        "power": 14,
+        "hit": 0,
+        "laughStart": 9,
+        "laughEnd": 8,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 9,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    },
+    {
+      "seed": 3,
+      "jumps": 23,
+      "djumps": 0,
+      "slides": 10,
+      "smashes": 78,
+      "coins": 1464,
+      "laughs": 9,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 178.6458333333335,
+      "chests": 28,
+      "rewardCoins": 184,
+      "stomps": 0,
+      "blocks": 0,
+      "boosts": 14,
+      "bosses": 0,
+      "distM": 6615.3,
+      "score": 21005,
+      "maxCombo": 267,
+      "chapter": 3,
+      "loop": 1,
+      "chapterReached": 3,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 23,
+        "djump": 0,
+        "slide": 10,
+        "coin": 624,
+        "smash": 78,
+        "power": 15,
+        "hit": 0,
+        "laughStart": 9,
+        "laughEnd": 9,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 10,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    },
+    {
+      "seed": 4,
+      "jumps": 28,
+      "djumps": 1,
+      "slides": 11,
+      "smashes": 67,
+      "coins": 1432,
+      "laughs": 9,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 323.46527777777817,
+      "chests": 26,
+      "rewardCoins": 217,
+      "stomps": 0,
+      "blocks": 0,
+      "boosts": 12,
+      "bosses": 0,
+      "distM": 6449.5,
+      "score": 20139,
+      "maxCombo": 348,
+      "chapter": 2,
+      "loop": 1,
+      "chapterReached": 2,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 28,
+        "djump": 1,
+        "slide": 11,
+        "coin": 652,
+        "smash": 67,
+        "power": 14,
+        "hit": 0,
+        "laughStart": 9,
+        "laughEnd": 8,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 9,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    },
+    {
+      "seed": 5,
+      "jumps": 22,
+      "djumps": 1,
+      "slides": 15,
+      "smashes": 72,
+      "coins": 1419,
+      "laughs": 9,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 323.84027777777817,
+      "chests": 26,
+      "rewardCoins": 194,
+      "stomps": 0,
+      "blocks": 0,
+      "boosts": 14,
+      "bosses": 0,
+      "distM": 6608.4,
+      "score": 20448,
+      "maxCombo": 428,
+      "chapter": 3,
+      "loop": 1,
+      "chapterReached": 3,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 22,
+        "djump": 1,
+        "slide": 15,
+        "coin": 639,
+        "smash": 72,
+        "power": 15,
+        "hit": 0,
+        "laughStart": 9,
+        "laughEnd": 8,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 10,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    },
+    {
+      "seed": 6,
+      "jumps": 24,
+      "djumps": 4,
+      "slides": 14,
+      "smashes": 66,
+      "coins": 1306,
+      "laughs": 8,
+      "hits": 0,
+      "hitAt": 0,
+      "maxY": 323.84027777777817,
+      "chests": 24,
+      "rewardCoins": 172,
+      "stomps": 0,
+      "blocks": 0,
+      "boosts": 12,
+      "bosses": 0,
+      "distM": 6328.9,
+      "score": 18995,
+      "maxCombo": 339,
+      "chapter": 2,
+      "loop": 1,
+      "chapterReached": 2,
+      "phase": "run",
+      "t": 90,
+      "cause": null,
+      "counts": {
+        "jump": 24,
+        "djump": 4,
+        "slide": 14,
+        "coin": 586,
+        "smash": 66,
+        "power": 14,
+        "hit": 0,
+        "laughStart": 8,
+        "laughEnd": 7,
+        "shieldBreak": 0,
+        "revive": 0,
+        "chapter": 9,
+        "bossStart": 0,
+        "bossDefeat": 0
+      }
+    }
+  ],
+  "results": [
+    {
+      "name": "同种子无输入 12s 状态一致",
+      "pass": true,
+      "detail": "x=1305.13 phase=dead"
+    },
+    {
+      "name": "无输入最终会撞到地面障碍",
+      "pass": true,
+      "detail": "cause=发条炸弹 at 108.8m"
+    },
+    {
+      "name": "首次死亡发生在 6 秒内",
+      "pass": true,
+      "detail": "hitAt=108.8m"
+    },
+    {
+      "name": "每局障碍生成随机（8 个种子至少 4 种不同障碍序列）",
+      "pass": true,
+      "detail": "crate>bomber>bomber | crate | bomber>bell | bomber>penguin>penguin>crate | bomber>crate | crate>bell>crate | bomber>penguin | penguin>bomber>bomber"
+    },
+    {
+      "name": "死亡后 deadT 继续推进",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "分数与距离一致增长",
+      "pass": true,
+      "detail": "scoreF=153.8 distM=108.8"
+    },
+    {
+      "name": "单跳最高点 170~200px",
+      "pass": true,
+      "detail": "maxY=178.6"
+    },
+    {
+      "name": "二段跳最高点 > 300px",
+      "pass": true,
+      "detail": "maxY=323.8 jumps=0"
+    },
+    {
+      "name": "落地后回到地面且跳跃次数清零",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "落地前按跳可缓冲并立刻起跳",
+      "pass": true,
+      "detail": "jumps=1 vy=-1006"
+    },
+    {
+      "name": "站立不滑铲会撞上落闸",
+      "pass": true,
+      "detail": "phase=dead cause=落闸"
+    },
+    {
+      "name": "按住滑铲可钻过落闸",
+      "pass": true,
+      "detail": "x=1585 phase=run slides=1"
+    },
+    {
+      "name": "滑铲不按住（只点一下）会立刻起身并撞上落闸",
+      "pass": true,
+      "detail": "滑铲帧数=1 phase=dead cause=落闸"
+    },
+    {
+      "name": "二段跳无法越过落闸（必须滑铲）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "只会跳的玩家撞在落闸上",
+      "pass": true,
+      "detail": "死在 812m 第2章 落闸"
+    },
+    {
+      "name": "空中按滑铲立刻下砸（fastFall）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "下砸落地自动接滑铲",
+      "pass": true,
+      "detail": "sliding=true slideT=0.00"
+    },
+    {
+      "name": "空中下砸比自然下落更快落地",
+      "pass": true,
+      "detail": "自然落地 84 步，下砸落地 73 步"
+    },
+    {
+      "name": "下落踩中木箱：踩扁并弹起",
+      "pass": true,
+      "detail": "vyAfter=-930 stomps=1"
+    },
+    {
+      "name": "踩怪后跳数重置为 1（还能再二段跳一次）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "踩怪弹起后能安全落地",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "地面撞木箱仍会死亡（不是随便碰就踩死）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "落闸不能踩（跳上去照样撞）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "主角初始站位在画面中间偏左（约 37%）",
+      "pass": true,
+      "detail": "HERO_X=470（37%）"
+    },
+    {
+      "name": "撞到落闸不会立刻死：被顶住、留在场上",
+      "pass": true,
+      "detail": "被顶住于 66.3m，push=220，事件=1"
+    },
+    {
+      "name": "被顶住时主角世界坐标不动、相机继续前进、屏幕位置左移",
+      "pass": true,
+      "detail": "世界x=66.3m 相机=84.6m 屏幕x=250"
+    },
+    {
+      "name": "不操作会被顶出画面才死亡（被顶出而非正面撞死）",
+      "pass": true,
+      "detail": "死亡时屏幕x=-48（阈值 -46） cause=落闸 pushed=true"
+    },
+    {
+      "name": "被落闸挡住后按住滑铲可钻过并继续跑",
+      "pass": true,
+      "detail": "cleared=true x=238.9m push=0"
+    },
+    {
+      "name": "脱身后缓一拍再自动跑回初始站位",
+      "pass": true,
+      "detail": "回到原位用时 2.19s"
+    },
+    {
+      "name": "被顶退很远后仍能按住滑铲脱身并跑回原位",
+      "pass": true,
+      "detail": "cleared=true home=true phase=run push=0"
+    },
+    {
+      "name": "种子 1：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6772m ch=4 score=21164 coins=1439 jumps=22 dj=2 slides=9 laughs=9 smash=79 combo=257"
+    },
+    {
+      "name": "种子 2：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6355m ch=3 score=19832 coins=1368 jumps=27 dj=0 slides=9 laughs=9 smash=70 combo=329"
+    },
+    {
+      "name": "种子 3：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6615m ch=4 score=21005 coins=1464 jumps=23 dj=0 slides=10 laughs=9 smash=78 combo=267"
+    },
+    {
+      "name": "种子 4：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6450m ch=3 score=20139 coins=1432 jumps=28 dj=1 slides=11 laughs=9 smash=67 combo=348"
+    },
+    {
+      "name": "种子 5：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6608m ch=4 score=20448 coins=1419 jumps=22 dj=1 slides=15 laughs=9 smash=72 combo=428"
+    },
+    {
+      "name": "种子 6：bot 存活 90s 且跑出 1500m 以上（跨多章 / 多轮）",
+      "pass": true,
+      "detail": "t=90.0s dist=6329m ch=3 score=18995 coins=1306 jumps=24 dj=4 slides=14 laughs=8 smash=66 combo=339"
+    },
+    {
+      "name": "30 秒内出现首次大笑（爽点）",
+      "pass": true,
+      "detail": "laughs=3 at 30.0s"
+    },
+    {
+      "name": "bot 收集中途有连收 combo ≥ 8",
+      "pass": true,
+      "detail": "maxCombo=239"
+    },
+    {
+      "name": "磁铁把高处奶糖吸过来",
+      "pass": true,
+      "detail": "无磁铁=0 有磁铁=6"
+    },
+    {
+      "name": "护盾抵挡一次撞击并存活",
+      "pass": true,
+      "detail": "x=1501 steps=379 broke=true shield=false inv=0.00"
+    },
+    {
+      "name": "护盾破碎后第二次撞击死亡",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "能量满自动进入超级大笑",
+      "pass": true,
+      "detail": "started=1"
+    },
+    {
+      "name": "大笑期间撞碎障碍并加分",
+      "pass": true,
+      "detail": "smashed=2 scoreF=734 phase=run"
+    },
+    {
+      "name": "大笑 5 秒后结束且能量归零",
+      "pass": true,
+      "detail": "ended=1 energy=0.0"
+    },
+    {
+      "name": "复活前已死亡",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "本局首次复活成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "复活后近处障碍被清空",
+      "pass": true,
+      "detail": "near=0"
+    },
+    {
+      "name": "复活后 2.2 秒无敌内不再死亡",
+      "pass": true,
+      "detail": "invT=0.40"
+    },
+    {
+      "name": "二次死亡后本局第二次复活被拒绝",
+      "pass": true,
+      "detail": "phase=dead cause=发条炸弹 pushed=false"
+    },
+    {
+      "name": "约 190m 出现并吃到里程宝箱",
+      "pass": true,
+      "detail": "{\"at\":206.7,\"coinsAfter\":47,\"rewardT\":4.2}"
+    },
+    {
+      "name": "宝箱立刻 +30 奶糖并开启奖励时间",
+      "pass": true,
+      "detail": "{\"at\":206.7,\"coinsAfter\":47,\"rewardT\":4.2}"
+    },
+    {
+      "name": "奖励时间在前方铺出成串奶糖雨",
+      "pass": true,
+      "detail": "rainCoins=14"
+    },
+    {
+      "name": "奖励时间得分 ×1.5",
+      "pass": true,
+      "detail": "普通=39.3 奖励=59.0 比值=1.500"
+    },
+    {
+      "name": "奖励时间结束后自动恢复 1 倍得分",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "速度随距离持续上升并在 1050 封顶",
+      "pass": true,
+      "detail": "0m=470 1000m=555 3000m=725 20000m=1050"
+    },
+    {
+      "name": "第二圈起启用 hardPool（更难图案）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "全部图案可构造且参数合法",
+      "pass": true,
+      "detail": "patterns=27/27"
+    },
+    {
+      "name": "30 秒内可吃到至少 2 只里程宝箱",
+      "pass": true,
+      "detail": "chests=7 dist=1638m"
+    },
+    {
+      "name": "每日任务按日期固定抽 3 个且互不重复",
+      "pass": true,
+      "detail": "12-23: 今天跑满 3 局→25 / 单局收集 70 个奶糖→30 / 单局得分达到 3000→40；12-24: runs,laugh,combo"
+    },
+    {
+      "name": "贪心 bot 240s 内跑完一圈进入第 2 轮",
+      "pass": true,
+      "detail": "dist=22835m loop=5 ch=6 score=63198 coins=3721 laughs=22 smash=204 chests=75 maxCombo=366 phase=run"
+    },
+    {
+      "name": "基础速度封顶（含加速带/大笑倍率后不超过上限×倍率）",
+      "pass": true,
+      "detail": "speed=1050.0 base=1050 cap=1050 上限(含倍率)=1688"
+    },
+    {
+      "name": "240 秒长局跑过 1 万米并连点击败守关 BOSS",
+      "pass": true,
+      "detail": "dist=22835m bossStart=2 bossDefeat=2 bosses=2"
+    },
+    {
+      "name": "第 2 轮速度高于第 1 轮",
+      "pass": true,
+      "detail": "loop0=479 loop1=883"
+    },
+    {
+      "name": "全部 7 章都有背景与图案池",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "每个章节池里的图案都存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "每个教学图案存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "章节总长 = LOOP_LEN",
+      "pass": true,
+      "detail": "LOOP_LEN=4760"
+    },
+    {
+      "name": "稳健与贪心两条策略都能跑满 60s",
+      "pass": true,
+      "detail": "[{\"seed\":1,\"safe\":{\"dist\":3773,\"score\":12412,\"coins\":891,\"phase\":\"run\"},\"greedy\":{\"dist\":3772,\"score\":12410,\"coins\":891,\"phase\":\"run\"}},{\"seed\":2,\"safe\":{\"dist\":3503,\"score\":11508,\"coins\":868,\"phase\":\"run\"},\"greedy\":{\"dist\":3503,\"score\":11508,\"coins\":868,\"phase\":\"run\"}},{\"seed\":3,\"safe\":{\"dist\":3697,\"score\":12199,\"coins\":873,\"phase\":\"run\"},\"greedy\":{\"dist\":3697,\"score\":12199,\"coins\":873,\"phase\":\"run\"}}]"
+    },
+    {
+      "name": "贪心路线奶糖数不少于稳健路线（允许 ±10 的随机波动）",
+      "pass": true,
+      "detail": "1:891→891 2:868→868 3:873→873"
+    },
+    {
+      "name": "地面按住滑铲不限时：按住 3.5 秒仍在滑铲，只起步一次",
+      "pass": true,
+      "detail": "按住420帧 中断0次 slideT=3.99s 起步=1"
+    },
+    {
+      "name": "松开滑铲键当帧立即起身（slideEnd）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "松开后再按可重新滑铲",
+      "pass": true,
+      "detail": "slides=2"
+    },
+    {
+      "name": "空中按住滑铲会加速下降（不直接滑铲）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "空中松开滑铲立刻取消下砸",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "空中按住下砸落地后自动接滑铲并持续按住保持",
+      "pass": true,
+      "detail": "落地帧=50 sliding=true slideT=0.50"
+    },
+    {
+      "name": "正面碰到小怪（企鹅/炸弹/狗/黑化企鹅）直接出局，不会顶退",
+      "pass": true,
+      "detail": "4 种小怪均正面撞死"
+    },
+    {
+      "name": "从上方踩中凑企鹅：踩扁并弹起",
+      "pass": true,
+      "detail": "stomped=true phase=run vyAfter=-930 cause=null"
+    },
+    {
+      "name": "踩上加速带进入冲刺：计时启动、有 boost 事件",
+      "pass": true,
+      "detail": "boostT=2.40 boosts=1"
+    },
+    {
+      "name": "冲刺期间速度 = 基础速度 × 加速倍率",
+      "pass": true,
+      "detail": "基础=473.4 冲刺=634.2 比值=1.340"
+    },
+    {
+      "name": "冲刺期间正面撞上障碍会撞碎而不是出局",
+      "pass": true,
+      "detail": "smashed=true phase=run smash=1"
+    },
+    {
+      "name": "冲刺到时结束并恢复基础速度",
+      "pass": true,
+      "detail": "boostT=0 speed=484.26 期望=484.29"
+    },
+    {
+      "name": "40 秒无限模式中会多次出现加速带",
+      "pass": true,
+      "detail": "出现加速带=8"
+    },
+    {
+      "name": "加速带都铺在空地：不压障碍贴图",
+      "pass": true,
+      "detail": "压到障碍的加速带=0/8"
+    },
+    {
+      "name": "bot 在这 40 秒里踩过加速带并存活",
+      "pass": true,
+      "detail": "boosts=4 phase=run dist=2177m"
+    },
+    {
+      "name": "1 万米之前不会冒出 BOSS；跑满 1 万米时守关 BOSS 登场接管画面",
+      "pass": true,
+      "detail": "{\"idx\":0,\"stage\":0,\"name\":\"发条爆破王\",\"need\":8,\"distM\":10000,\"phase\":\"boss\",\"boss\":\"发条爆破王\"} 登场前=9999.3"
+    },
+    {
+      "name": "BOSS 登场时角色站定、前方清出安全跑道，下一个 BOSS 排到 2 万米",
+      "pass": true,
+      "detail": "站定=true 前方无障碍=true"
+    },
+    {
+      "name": "BOSS 战期间世界暂停（里程不再推进）",
+      "pass": true,
+      "detail": "freezeOk=true"
+    },
+    {
+      "name": "连点蓄力：每次点击 +1，累计 need 次（第 8 次打满）",
+      "pass": true,
+      "detail": "need=8 bossHit=7 序列=1,2,3,4,5,6,7"
+    },
+    {
+      "name": "蓄力打满即击败 BOSS：回到跑道、+分数、记录击败数",
+      "pass": true,
+      "detail": "{\"gain\":200,\"stage\":0,\"name\":\"发条爆破王\",\"phase\":\"run\",\"bosses\":1,\"bossGone\":true,\"nextM\":10000,\"bossAtM\":20000,\"bossStage\":1}"
+    },
+    {
+      "name": "击败后进入下一关：距下一个 BOSS 约 1 万米",
+      "pass": true,
+      "detail": "nextM=10000 bossAtM=20000"
+    },
+    {
+      "name": "每 1 万米一个 BOSS：10km、20km … 80km 依次登场",
+      "pass": true,
+      "detail": "10000,20000,30000,40000,50000,60000,70000,80000"
+    },
+    {
+      "name": "蓄力次数逐关 +2（8/10/12/…/22），BOSS 立绘按 7 个循环（第 8 关回到第 1 个）",
+      "pass": true,
+      "detail": "8:发条爆破王 / 10:黑化企鹅首领 / 12:刀盾狗将军 / 14:紫帽大法师 / 16:重锤督军 / 18:盾卫统领 / 20:偷笑魔王 / 22:发条爆破王"
+    },
+    {
+      "name": "连续 8 关击败后 bossStage=8、击败数=8，下一个 BOSS 排在 90km",
+      "pass": true,
+      "detail": "stage=8 bosses=8 bossAtM=90000"
+    }
+  ]
+}

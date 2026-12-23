@@ -1,0 +1,188 @@
+{
+  "source": "离线原文件（勇者奶蛙传 离线版）assets，经用户授权用于本作",
+  "ingested": "2026-12-23T07:15:55.339Z",
+  "images": [
+    {
+      "file": "img/bg-village.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/village.webp",
+      "bytes": 175960,
+      "sha256": "3a925047b1171bd28444feae589aa3e1bc6ac74afd44984afad97480c0f4e314"
+    },
+    {
+      "file": "img/bg-forest.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/forest.webp",
+      "bytes": 140164,
+      "sha256": "d53048df10a64381e0bc2e6a814a8cf4665e2152383bca69e9694016147a0eb0"
+    },
+    {
+      "file": "img/bg-mountain.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/mountain.webp",
+      "bytes": 125124,
+      "sha256": "d34106cb3c6529479efaad63f3b8f3fe10cfa4c05a4ee158d0060f18fe24c881"
+    },
+    {
+      "file": "img/bg-bridge.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/bridge.webp",
+      "bytes": 103214,
+      "sha256": "f4a06a3cfe81b9c97bbea9704a7d4e1cc19ce35af47c418a352f96f21a6d3769"
+    },
+    {
+      "file": "img/bg-courtyard.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/courtyard.webp",
+      "bytes": 146778,
+      "sha256": "394b10cb4cc679364e52917a5f7e8d53bbdf3a0401e3bbf5db82b56b269b3920"
+    },
+    {
+      "file": "img/bg-hall.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/hall.webp",
+      "bytes": 136470,
+      "sha256": "8c0ad0be4098fcf92deb4a8e21b4e54bf648f5265cd8b36eef9a2909ec79b68c"
+    },
+    {
+      "file": "img/bg-throne.webp",
+      "role": "bg",
+      "source": "离线原文件/assets/backgrounds/throne.webp",
+      "bytes": 151562,
+      "sha256": "af3747f3e5331147eafd872301151867e2fefe26513d1eaa4153ed0863723bfb"
+    },
+    {
+      "file": "img/hero-run.webp",
+      "role": "actor",
+      "source": "离线原文件/assets/characters/hero-run.webp",
+      "bytes": 50326,
+      "sha256": "9f3b0d0d2fa5c99259d9fa2178c4acca5fd97a06beb11fa2b4c08791cd851891"
+    },
+    {
+      "file": "img/hero-idle.webp",
+      "role": "actor",
+      "source": "离线原文件/assets/characters/hero-idle.webp",
+      "bytes": 32422,
+      "sha256": "d0ab30eca489e7c11dd96bb760c3ea21296cfb1190c1859839c57e4db0dcdac2"
+    },
+    {
+      "file": "img/hero-laugh.webp",
+      "role": "actor",
+      "source": "离线原文件/assets/characters/hero-laugh.webp",
+      "bytes": 48284,
+      "sha256": "ebde9c8d17d00cf43e7eaa60a12291a10ba482caf96a7aca86c4595da6547bfe"
+    },
+    {
+      "file": "img/hero-poster.webp",
+      "role": "actor",
+      "source": "离线原文件/assets/characters/hero-poster.webp",
+      "bytes": 64834,
+      "sha256": "3519e79f10b308ec5286c59cd735f39d000bbf6a484bb457e423333287e04d7d"
+    },
+    {
+      "file": "img/hero-stand.webp",
+      "role": "actor",
+      "source": "离线原文件/assets/characters/hero.webp",
+      "bytes": 6650,
+      "sha256": "e992d57524cf0cad0b131b04933c3f946fde506f2467b2550d6aa23757b4e30d"
+    },
+    {
+      "file": "img/ob-crate.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/crate.webp",
+      "bytes": 3058,
+      "sha256": "897f891f328ca87ef94c94985597f5341b337756088b83583e35538d967684bb"
+    },
+    {
+      "file": "img/ob-bomber.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/bomber.webp",
+      "bytes": 49670,
+      "sha256": "1257e4a3e849f890c11cad5e67549b3f6ca0859f52dc4a6680e0633743c6799e"
+    },
+    {
+      "file": "img/ob-bell.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/bell.webp",
+      "bytes": 45050,
+      "sha256": "ff1f2d941183ccebcaea91c21ee807ffbb4741551f711628424d7b9dd0aeb28a"
+    },
+    {
+      "file": "img/ob-shooter.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/shooter.webp",
+      "bytes": 46334,
+      "sha256": "c0873a08eea874b33c03bac7081a4b5e2af058380ada1057f980efc215673505"
+    },
+    {
+      "file": "img/ob-dog.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/dog.webp",
+      "bytes": 44526,
+      "sha256": "a7473c0603c03cac928c340952cb72e22fe4cbca7bf0ab672099c06cf14f3393"
+    },
+    {
+      "file": "img/ob-hammer.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/hammer.webp",
+      "bytes": 64112,
+      "sha256": "fd23864b43f2f02dbc9beb15798b1be4a8e011c67299d1aa30501de083cea423"
+    },
+    {
+      "file": "img/ob-shield.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/shield.webp",
+      "bytes": 60112,
+      "sha256": "44b6447e15f576137b8c2a0cc73ce50d33e8d65eff11988ac831666955f62e31"
+    },
+    {
+      "file": "img/ob-penguin.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/penguin.webp",
+      "bytes": 54214,
+      "sha256": "131d07283c15c9eb79ac13329a0206eebe14a2be44fe51f71eb0c7da9adec411"
+    },
+    {
+      "file": "img/ob-penguin-rage.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/penguin-rage.webp",
+      "bytes": 34310,
+      "sha256": "22e33ac98dea76ae5d159d142dcb714435d9736a07ec3d29d84efb608cc7c898"
+    },
+    {
+      "file": "img/ob-chaser.webp",
+      "role": "obstacle",
+      "source": "离线原文件/assets/characters/chaser.webp",
+      "bytes": 52360,
+      "sha256": "d70f52e540603bcbb6ab6fc3575379a2bf93f980403ed10959deb9fe2b266d62"
+    },
+    {
+      "file": "img/naidan-idle.webp",
+      "role": "extra",
+      "source": "离线原文件/assets/characters/naidan-idle.webp",
+      "bytes": 20662,
+      "sha256": "73fcd0b0d1d040e2753c52c94e3a46635dcf55c644874e19aa6a2dfb2bcc64af"
+    },
+    {
+      "file": "img/naidan-laugh.webp",
+      "role": "extra",
+      "source": "离线原文件/assets/characters/naidan-laugh.webp",
+      "bytes": 22818,
+      "sha256": "9261b328699ed580374ad945bea06bfab77f84371d2c57b8c64cf9d299ea855d"
+    },
+    {
+      "file": "img/naidan-call.webp",
+      "role": "extra",
+      "source": "离线原文件/assets/characters/naidan-call.webp",
+      "bytes": 22112,
+      "sha256": "2d8b4ab6190ddb0a9f2d3ec0f6873c67eb55999804f09e99096167044a9faf20"
+    },
+    {
+      "file": "img/boss-laugh.webp",
+      "role": "extra",
+      "source": "离线原文件/assets/characters/boss-laugh.webp",
+      "bytes": 61470,
+      "sha256": "cfd4a2f037c3d2c5bed18370562ba8e53e08b39ef273d6da3be4ca4d0d78a027"
+    }
+  ]
+}

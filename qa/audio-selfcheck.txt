@@ -1,0 +1,10 @@
+== detect ==
+[FAIL] ENGINE_UNKNOWN：未能识别工程类型——根目录缺 UE 的 .uproject / Godot 的 project.godot / Unity 的 ProjectSettings/ProjectVersion.txt / Cocos 的 project.json
+[PASS] AUDIO_DIR_OK：定位到 1 个音频目录：assets/audio
+-- 1/2 通过（PASS 1 / WARN 0 / FAIL 1 / INFO 0）
+== clips ==
+[FAIL] ENGINE_UNKNOWN：未识别到工程类型（Unity 的 Assets/、Godot 的 project.godot、UE 的 .uproject、Cocos 的 settings/ 特征均未命中）——请核对传入的是工程根目录后重跑
+-- 0/1 通过（PASS 0 / WARN 0 / FAIL 1 / INFO 0）
+== mixbus ==
+[FAIL] ENGINE_UNKNOWN：未识别到工程类型——无法核对音频总线配置，请核对传入的是工程根目录后重跑
+-- 0/1 通过（PASS 0 / WARN 0 / FAIL 1 / INFO 0）

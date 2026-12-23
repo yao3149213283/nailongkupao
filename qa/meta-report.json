@@ -1,0 +1,90 @@
+{
+  "when": "2026-12-23T08:59:35.206Z",
+  "checks": [
+    {
+      "name": "全新存档：最佳纪录/积分/排行榜为空，每日任务生成 3 个",
+      "ok": true,
+      "detail": "missions=今天跑满 3 局 / 单局收集 70 个奶糖 / 单局得分达到 3000"
+    },
+    {
+      "name": "排行榜空状态可打开",
+      "ok": true
+    },
+    {
+      "name": "空中按住 ↓ 触发下砸并落地接滑铲（松开即起身）",
+      "ok": true,
+      "detail": "dived=true slid=true maxY=160"
+    },
+    {
+      "name": "第 1 局：新纪录 + 本局排名第 1",
+      "ok": true,
+      "detail": "rank=1 score=154 best=154"
+    },
+    {
+      "name": "第 2 局：进入排行榜并显示名次（≤2 名）",
+      "ok": true,
+      "detail": "rank=2 board=2 runs=2 totalScore=308"
+    },
+    {
+      "name": "累计积分 = 两局得分之和",
+      "ok": true,
+      "detail": "154+154=308"
+    },
+    {
+      "name": "排行榜按得分降序且保留最佳分",
+      "ok": true,
+      "detail": "board=154>154 best=154"
+    },
+    {
+      "name": "返回首页显示最佳纪录与累计积分",
+      "ok": true,
+      "detail": "best=154 bestDist=109 totalScore=308"
+    },
+    {
+      "name": "排行榜面板展示记录",
+      "ok": true
+    },
+    {
+      "name": "每日任务面板可打开且进度已累计",
+      "ok": true,
+      "detail": "runs:2/3 coins:9/70 score:154/3000"
+    },
+    {
+      "name": "首页每日任务红点（1 个可领取）与累计积分显示",
+      "ok": true,
+      "detail": "totalScore=12345 coins=50"
+    },
+    {
+      "name": "领取任务奖励：+30 奶糖并入账",
+      "ok": true,
+      "detail": "coins=80 claimed=true"
+    },
+    {
+      "name": "吃到里程宝箱：+30 奶糖并进入奖励时间（×1.5 + 奶糖雨）",
+      "ok": true,
+      "detail": "{\"chests\":1,\"rewardT\":3.57,\"coins\":53,\"dist\":195.3,\"bonusLeft\":14,\"score\":433,\"phase\":\"run\"}"
+    },
+    {
+      "name": "宝箱后仍存活并继续随机地图",
+      "ok": true
+    },
+    {
+      "name": "无限模式继续推进（640m+，已过第一个守关 BOSS 进入第 2 章）",
+      "ok": true,
+      "detail": "{\"dist\":663,\"chests\":3,\"coins\":204,\"chapter\":1,\"laughs\":2,\"stomps\":0}"
+    }
+  ],
+  "errors": [],
+  "pass": 15,
+  "fail": 0,
+  "samples": {
+    "botRun": {
+      "dist": 663,
+      "chests": 3,
+      "coins": 204,
+      "chapter": 1,
+      "laughs": 2,
+      "stomps": 0
+    }
+  }
+}

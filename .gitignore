@@ -1,0 +1,17 @@
+# 本地工具缓存与工作记录
+.tools/.npmcache/
+.workbuddy/
+
+# QA 截图与跑图产物（保留 qa 下的 json/txt 报告）
+qa/shots/
+qa/block/
+qa/boss/
+qa/flow/
+qa/meta/
+qa/art/
+
+# 系统与编辑器文件
+Thumbs.db
+.DS_Store
+*.log
+node_modules/

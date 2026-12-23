@@ -1,0 +1,154 @@
+{
+  "when": "2026-12-23T09:00:08.594Z",
+  "checks": [
+    {
+      "name": "撞上落闸没有立即死亡，而是被顶住并后退",
+      "ok": true,
+      "detail": "{\"phase\":\"run\",\"push\":223,\"blocked\":true,\"camM\":50.9,\"xM\":32.3,\"heroSX\":247,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":null,\"pushed\":null,\"recoverT\":0.42,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "被顶住期间相机继续前进、主角屏幕位置持续左移",
+      "ok": true,
+      "detail": "push 223→472 cam 50.9→71.6 x 32.3→32.3 phase run→run"
+    },
+    {
+      "name": "一直不操作会被顶出画面才死亡",
+      "ok": true,
+      "detail": "{\"phase\":\"dead\",\"push\":519,\"blocked\":false,\"camM\":75.5,\"xM\":32.3,\"heroSX\":-49,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":\"落闸\",\"pushed\":true,\"recoverT\":0.42,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "结算记录为\"被顶出画面\"（落闸）",
+      "ok": true,
+      "detail": "cause=落闸 pushed=true"
+    },
+    {
+      "name": "被落闸挡住后按住 ↓ 滑铲可钻过并自动跑回初始站位",
+      "ok": true,
+      "detail": "mid={\"phase\":\"run\",\"push\":0,\"blocked\":false,\"camM\":42.6,\"xM\":42.6,\"heroSX\":470,\"y\":0,\"sliding\":true,\"slideT\":0.13,\"cause\":null,\"pushed\":null,\"recoverT\":0,\"meaning\":\"play\"} end={\"phase\":\"run\",\"push\":0,\"blocked\":false,\"camM\":42.6,\"xM\":42.6,\"heroSX\":470,\"y\":0,\"sliding\":true,\"slideT\":0.13,\"cause\":null,\"pushed\":null,\"recoverT\":0,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "被顶退很远后按住 ↓ 仍能脱身并跑回原位",
+      "ok": true,
+      "detail": "farPush=361 end={\"phase\":\"run\",\"push\":0,\"blocked\":false,\"camM\":103.3,\"xM\":103.3,\"heroSX\":470,\"y\":0,\"sliding\":true,\"slideT\":0.7,\"cause\":null,\"pushed\":null,\"recoverT\":0,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "正面撞上「crate」直接出局（pushed=false，不被顶退）",
+      "ok": true,
+      "detail": "{\"phase\":\"dead\",\"push\":0,\"blocked\":false,\"camM\":36.7,\"xM\":36.7,\"heroSX\":470,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":\"木箱\",\"pushed\":false,\"recoverT\":0,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "正面撞上「penguin」直接出局（pushed=false，不被顶退）",
+      "ok": true,
+      "detail": "{\"phase\":\"dead\",\"push\":0,\"blocked\":false,\"camM\":38,\"xM\":38,\"heroSX\":470,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":\"凑企鹅\",\"pushed\":false,\"recoverT\":0,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "正面撞上「dog」直接出局（pushed=false，不被顶退）",
+      "ok": true,
+      "detail": "{\"phase\":\"dead\",\"push\":0,\"blocked\":false,\"camM\":34.7,\"xM\":34.7,\"heroSX\":470,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":\"刀盾狗\",\"pushed\":false,\"recoverT\":0,\"meaning\":\"play\"}"
+    },
+    {
+      "name": "木箱可起跳越过（正面不碰、存活继续跑）",
+      "ok": true,
+      "detail": "{\"phase\":\"run\",\"push\":0,\"blocked\":false,\"camM\":68.6,\"xM\":68.6,\"heroSX\":470,\"y\":0,\"sliding\":false,\"slideT\":0,\"cause\":null,\"pushed\":null,\"recoverT\":0,\"meaning\":\"play\"}"
+    }
+  ],
+  "errors": [],
+  "pass": 10,
+  "fail": 0,
+  "samples": {
+    "pushDeath": {
+      "phase": "dead",
+      "push": 519,
+      "blocked": false,
+      "camM": 75.5,
+      "xM": 32.3,
+      "heroSX": -49,
+      "y": 0,
+      "sliding": false,
+      "slideT": 0,
+      "cause": "落闸",
+      "pushed": true,
+      "recoverT": 0.42,
+      "meaning": "play"
+    },
+    "escape": {
+      "mid": {
+        "phase": "run",
+        "push": 0,
+        "blocked": false,
+        "camM": 42.6,
+        "xM": 42.6,
+        "heroSX": 470,
+        "y": 0,
+        "sliding": true,
+        "slideT": 0.13,
+        "cause": null,
+        "pushed": null,
+        "recoverT": 0,
+        "meaning": "play"
+      },
+      "c": {
+        "phase": "run",
+        "push": 0,
+        "blocked": false,
+        "camM": 42.6,
+        "xM": 42.6,
+        "heroSX": 470,
+        "y": 0,
+        "sliding": true,
+        "slideT": 0.13,
+        "cause": null,
+        "pushed": null,
+        "recoverT": 0,
+        "meaning": "play"
+      }
+    },
+    "farEscape": {
+      "far": {
+        "phase": "run",
+        "push": 361,
+        "blocked": true,
+        "camM": 65.6,
+        "xM": 35.6,
+        "heroSX": 109,
+        "y": 0,
+        "sliding": false,
+        "slideT": 0,
+        "cause": null,
+        "pushed": null,
+        "recoverT": 0.42,
+        "meaning": "play"
+      },
+      "c": {
+        "phase": "run",
+        "push": 0,
+        "blocked": false,
+        "camM": 103.3,
+        "xM": 103.3,
+        "heroSX": 470,
+        "y": 0,
+        "sliding": true,
+        "slideT": 0.7,
+        "cause": null,
+        "pushed": null,
+        "recoverT": 0,
+        "meaning": "play"
+      }
+    },
+    "frontal": {
+      "phase": "dead",
+      "push": 0,
+      "blocked": false,
+      "camM": 36.7,
+      "xM": 36.7,
+      "heroSX": 470,
+      "y": 0,
+      "sliding": false,
+      "slideT": 0,
+      "cause": "木箱",
+      "pushed": false,
+      "recoverT": 0,
+      "meaning": "play"
+    }
+  }
+}

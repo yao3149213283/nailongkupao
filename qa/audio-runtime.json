@@ -1,0 +1,263 @@
+{
+  "when": "2026-12-23T09:00:27.851Z",
+  "checks": [
+    {
+      "name": "初始（未解锁）AudioContext 挂起，不违规出声",
+      "ok": true,
+      "detail": "ctx=running music=run"
+    },
+    {
+      "name": "首次点击后解锁并播放奔跑 BGM",
+      "ok": true,
+      "detail": "ctx=running normal(t=1.61,paused=false) gain.bgm=0.4"
+    },
+    {
+      "name": "BGM 总线增益在预算内（≤ 0.5×0.8）",
+      "ok": true,
+      "detail": "bgm=0.4 master=0.714 sfx=0.72 vo=0.846 amb=0.249"
+    },
+    {
+      "name": "暂停：BGM 增益降到一半并低通闷化",
+      "ok": true,
+      "detail": "paused=true filterHz=560 bgm 0.4→0.2"
+    },
+    {
+      "name": "恢复：低通打开、增益回升",
+      "ok": true,
+      "detail": "filterHz=18000 bgm=0.4"
+    },
+    {
+      "name": "M 静音：Master 归零",
+      "ok": true,
+      "detail": "master=0"
+    },
+    {
+      "name": "再按 M 恢复音量",
+      "ok": true,
+      "detail": "master=0.714"
+    },
+    {
+      "name": "音乐滑条只改 BGM 总线",
+      "ok": true,
+      "detail": "bgm 0.4→0.175; sfx 0.72; vo 0.846"
+    },
+    {
+      "name": "音效滑条只改 SFX 总线",
+      "ok": true,
+      "detail": "sfx 0.72→0.32; bgm 0.4"
+    },
+    {
+      "name": "22 秒自动游玩：音效与语音持续触发（含守关 BOSS 战）",
+      "ok": true,
+      "detail": "sfxTriggered=285 dist=1341m coins=389 laughs?true magnet?true"
+    },
+    {
+      "name": "声部并发未超上限（≤ 22）且无抢占丢失",
+      "ok": true,
+      "detail": "peakVoices=3 maxActive=3 forcedStops=0"
+    },
+    {
+      "name": "无音频资源加载错误",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "预载 3 个短音效已解码为 PCM，5 个长音频走流式",
+      "ok": true,
+      "detail": "decoded=3 (343 KB PCM) stream=5"
+    },
+    {
+      "name": "死亡 → 结算：切到 death 主题并停掉正常主题",
+      "ok": true,
+      "detail": "state=result death(t=1.32,paused=false) normal(paused=true) cause=木箱"
+    },
+    {
+      "name": "结算 → 再来一局：normal 主题重新响起，death 淡出暂停",
+      "ok": true,
+      "detail": "normal(t=1.1) death(paused=true) scene=play"
+    },
+    {
+      "name": "结算 → 首页：回到 menu 状态，normal 主题续播",
+      "ok": true,
+      "detail": "scene=home state=menu normal(t=1.42,paused=false) death(paused=true)"
+    }
+  ],
+  "errors": [],
+  "pass": 16,
+  "fail": 0,
+  "samples": {
+    "laughAudio": {
+      "voices": 2,
+      "superLaugh": {
+        "paused": false,
+        "t": 0.45,
+        "want": false,
+        "routed": false,
+        "vol": 0.73
+      },
+      "gains": {
+        "master": 0.714,
+        "bgm": 0.28,
+        "sfx": 0.72,
+        "vo": 0.846,
+        "amb": 0.275
+      },
+      "filterHz": 20000
+    },
+    "after22s": {
+      "audio": {
+        "graph": true,
+        "ctxState": "running",
+        "activeVoices": 2,
+        "peakVoices": 3,
+        "forcedStops": 0,
+        "sfxTriggered": 285,
+        "decodedClips": 3,
+        "decodedBytes": 351660,
+        "streamClips": 5,
+        "loadErrors": [],
+        "music": {
+          "state": "run",
+          "fade": 0.35
+        },
+        "paused": false,
+        "laugh": true,
+        "chapter": 2,
+        "gains": {
+          "master": 0.714,
+          "bgm": 0.28,
+          "sfx": 0.72,
+          "vo": 0.846,
+          "amb": 0.275
+        },
+        "buses": {
+          "master": "BUS_Master",
+          "bgm": "BUS_BGM",
+          "sfx": "BUS_SFX",
+          "vo": "BUS_VO",
+          "amb": "BUS_Ambience"
+        },
+        "vol": {
+          "master": 0.85,
+          "bgm": 0.8,
+          "sfx": 0.9,
+          "vo": 0.9
+        },
+        "muted": false,
+        "filterHz": 20000,
+        "streams": {
+          "MUS_Theme_Normal": {
+            "paused": false,
+            "t": 26.35,
+            "want": true,
+            "routed": true,
+            "vol": 1
+          },
+          "MUS_Theme_Death": {
+            "paused": true,
+            "t": 0,
+            "want": false,
+            "routed": true,
+            "vol": 1
+          },
+          "VO_SuperLaugh": {
+            "paused": false,
+            "t": 0.48,
+            "want": false,
+            "routed": false,
+            "vol": 0.73
+          },
+          "VO_NaidanCheer": {
+            "paused": true,
+            "t": 5.2,
+            "want": false,
+            "routed": false,
+            "vol": 0.7
+          },
+          "VO_PenguinRage": {
+            "paused": true,
+            "t": 0,
+            "want": false,
+            "routed": false,
+            "vol": 0.72
+          }
+        }
+      },
+      "status": {
+        "phase": "run",
+        "distM": 1341,
+        "coins": 389,
+        "score": 4767,
+        "chapter": 2,
+        "loop": 0,
+        "energy": 100,
+        "shield": true,
+        "magnet": 0.8,
+        "laugh": 4.21,
+        "reward": 4.17,
+        "boost": 2.15,
+        "chests": 6,
+        "push": 0,
+        "blocked": false,
+        "blockT": 0,
+        "sliding": false,
+        "cause": null,
+        "pushed": false,
+        "boss": null,
+        "bossAtM": 10000,
+        "nextBossM": 8659,
+        "bosses": 0
+      }
+    },
+    "resultAudio": {
+      "music": {
+        "state": "result",
+        "fade": 0.6
+      },
+      "gains": {
+        "master": 0.714,
+        "bgm": 0.4,
+        "sfx": 0.72,
+        "vo": 0.846,
+        "amb": 0.25
+      },
+      "streams": {
+        "MUS_Theme_Normal": {
+          "paused": true,
+          "t": 4.33,
+          "want": false,
+          "routed": true,
+          "vol": 1
+        },
+        "MUS_Theme_Death": {
+          "paused": false,
+          "t": 1.32,
+          "want": true,
+          "routed": true,
+          "vol": 1
+        },
+        "VO_SuperLaugh": {
+          "paused": true,
+          "t": 0,
+          "want": false,
+          "routed": false,
+          "vol": 0.72
+        },
+        "VO_NaidanCheer": {
+          "paused": true,
+          "t": 0,
+          "want": false,
+          "routed": false,
+          "vol": 0.72
+        },
+        "VO_PenguinRage": {
+          "paused": true,
+          "t": 0,
+          "want": false,
+          "routed": false,
+          "vol": 0.72
+        }
+      }
+    }
+  }
+}
